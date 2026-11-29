@@ -8,7 +8,7 @@ export default function Home() {
       <section className="hero">
         <div className="wrap">
           <div className="kicker">The yorCMO Alliance</div>
-          <h1>You build equity for everyone but yourself. <em>Start building your own.</em></h1>
+          <h1>You build value for everyone but yourself. <em>Start building your own.</em></h1>
           <p className="lede">
             Every company that hires you counts on your expertise to build value in its business. When you stop
             showing up, the pay stops, and the value you built stays with them. The Alliance is a community for
@@ -65,9 +65,9 @@ export default function Home() {
               leadership, and the best marketing leaders can deliver it to several companies at once.
             </p>
             <p style={{ marginTop: 16 }}>
-              The bet paid off. Since then, more than 25 CMOs have run our system, the 6 Fundamentals of Marketing,
-              for more than 100 companies. But working alongside those CMOs, and the specialists and consultants they
-              partnered with, we kept seeing the same two problems.
+              Since then, yorCMO CMOs have run our system, the 6 Fundamentals of Marketing, with growing companies.
+              But working alongside those CMOs, and the specialists and consultants they partnered with, we kept
+              seeing the same two problems.
             </p>
             <p>
               <strong>Independent marketers hunt for clients alone.</strong> The work is excellent; the pipeline isn't.
@@ -79,8 +79,8 @@ export default function Home() {
           </div>
           <div className="grid">
             <div className="card"><span className="stat-n">2016</span><p>yorCMO founded to bring senior marketing leadership to growing companies</p></div>
-            <div className="card"><span className="stat-n">25+</span><p>CMOs who have run the 6 Fundamentals of Marketing</p></div>
-            <div className="card"><span className="stat-n">100+</span><p>companies served with the system</p></div>
+            <div className="card"><span className="stat-n">6</span><p>Fundamentals of Marketing: the system yorCMO CMOs run with owners</p></div>
+            <div className="card"><span className="stat-n">10 years</span><p>celebrated at the yorCMO Summit in Dallas, March 2027</p></div>
           </div>
         </div>
       </section>
@@ -151,7 +151,7 @@ export default function Home() {
           <div className="section-head">
             <div className="kicker">The path members follow</div>
             <h2>Earn. Scale. Own.</h2>
-            <p className="lede">Three stages built on the five FROST pillars: Focus, Resourcing, Own Your Market, Systems and Transfer Trust. Every quarter we track income, owner delivery hours, repeatable revenue, profit and transferable assets, so you can see the firm becoming an asset.</p>
+            <p className="lede">Three stages built on the five FROST pillars: Focus, Resourcing, Own Your Market, Systems and Transfer Trust. Every quarter we track income, owner delivery hours, repeatable revenue and profit, so you can see the firm growing beyond your own hours.</p>
           </div>
           <div className="grid g3 eso">
             <div className="card"><span className="tag">Focus · Own Your Market</span><h3>Earn</h3><p>Build a repeatable pipeline and steady income through Cobbler, referrals and collaboration with other members.</p></div>

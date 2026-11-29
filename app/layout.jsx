@@ -3,7 +3,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
 export const metadata = {
-  title: { default: 'yorCMO Alliance — Earn today. Scale tomorrow. Own the upside.', template: '%s · yorCMO Alliance' },
+  title: { default: 'yorCMO Alliance — Earn today. Scale tomorrow. Own what you build.', template: '%s · yorCMO Alliance' },
   description: 'Founded by Joe Frost, the yorCMO Alliance is a community for marketing entrepreneurs (CMOs, marketers, specialists and consultants) building firms they own: pipeline, the FROST framework, community and a member marketplace.',
 };
 

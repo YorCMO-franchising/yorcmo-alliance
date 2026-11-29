@@ -7,15 +7,15 @@ export default function Footer() {
         <div className="cols">
           <div>
             <Link className="brand" href="/"><b>yorCMO</b><span>Alliance</span></Link>
-            <p className="tagline">Earn today. Scale tomorrow. Own the upside.</p>
-            <p>You bring the expertise. We bring the leverage. You build the equity in your firm.</p>
+            <p className="tagline">Earn today. Scale tomorrow. Own what you build.</p>
+            <p>You bring the expertise. We bring the leverage. You own what you build.</p>
           </div>
           <div>
             <h4>Alliance</h4>
             <Link href="/story">Our story</Link>
             <Link href="/membership">Membership</Link>
             <Link href="/marketplace">Marketplace</Link>
-            <Link href="/operating-cmo">Operating CMO™</Link>
+            <Link href="/operating-cmo">A different job</Link>
             <Link href="/apply">Apply</Link>
           </div>
           <div>

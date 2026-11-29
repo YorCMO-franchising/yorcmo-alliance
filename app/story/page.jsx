@@ -43,8 +43,7 @@ export default function Story() {
               <h2>From going fractional to building practices</h2>
               <p>
                 At first, the job was helping great CMOs become fractional. Then it became helping fractional CMOs
-                build successful practices. More than 25 CMOs have run the 6 Fundamentals for more than 100
-                companies.
+                build successful practices.
               </p>
               <p>
                 Joe saw that fractional leaders had nowhere to find each other, so he founded the Fractional
@@ -66,7 +65,7 @@ export default function Story() {
               <p>
                 <strong>Value that walks out the door.</strong> Every company that hires an independent marketer counts
                 on their expertise to build value in its business. When they stop showing up, the pay stops, and the
-                systems, the team and the know-how stay behind. They build equity for everyone but themselves.
+                systems, the team and the know-how stay behind. They build value for everyone but themselves.
               </p>
               <p>
                 Owners have the mirror image of the problem. When the person running marketing leaves, marketing
@@ -98,7 +97,7 @@ export default function Story() {
                 <dt>PURPOSE</dt><dd>Create wealth for marketing entrepreneurs.</dd>
                 <dt>VISION</dt><dd>Become the most trusted platform for building independently owned marketing enterprises.</dd>
                 <dt>MISSION</dt><dd>Multiply the expertise of exceptional marketing leaders through collective leverage.</dd>
-                <dt>PROMISE</dt><dd>Earn today. Scale tomorrow. Own the upside.</dd>
+                <dt>PROMISE</dt><dd>Earn today. Scale tomorrow. Own what you build.</dd>
               </dl>
             </div>
           </div>
@@ -153,7 +152,7 @@ export default function Story() {
             <li><strong>Fighting scope creep instead of monetizing it.</strong> When extra work appears, bring in a partner and profit.</li>
             <li><strong>Selling agnostic instead of specializing.</strong> Generalists grind. Specialists scale.</li>
             <li><strong>Maximizing income instead of optimizing ROI.</strong> The goal is not to work more. It's to earn smarter.</li>
-            <li><strong>Trading hours instead of building equity.</strong> Most fractionals sell the one thing they cannot scale: their own time.</li>
+            <li><strong>Trading hours instead of building a firm.</strong> Most fractionals sell the one thing they cannot scale: their own time.</li>
           </ol>
         </div>
       </section>
@@ -174,7 +173,7 @@ export default function Story() {
               ['R', 'Resourcing', 'The engine of scale', 'Scale', 'Build your bench: team, peers, partners, vendors and lead sources. Do only what only you can do. Everything else is a resourcing decision.'],
               ['O', 'Own Your Market', 'Authority over attention', 'Earn', 'Become the category-of-one in your niche with a signature framework, offer and content. You don\'t win because you\'re talented. You win because you\'re known.'],
               ['S', 'Systems', 'Built to scale without you', 'Scale', 'Workflows, SOPs, evergreen engines and AI workers, so you shift from operator to owner. Your future firm is human, outsourced and AI.'],
-              ['T', 'Transfer Trust', 'From person to platform', 'Own', 'Move trust from you, to your systems, to your team, to your firm, until the business is an asset you could sell.'],
+              ['T', 'Transfer Trust', 'From person to platform', 'Own', 'Move trust from you, to your systems, to your team, to your firm, until clients trust the firm, not just you.'],
             ].map(([l, name, sub, stage, body]) => (
               <div className="card frost-card" key={l}>
                 <div className="frost-letter">{l}</div>
@@ -203,9 +202,8 @@ export default function Story() {
             <li>We do not chase clients. We attract them.</li>
             <li>We do not compete on price. We compete on authority.</li>
             <li>We do not build dependency. We build transferable trust.</li>
-            <li>We do not just earn income. We build equity.</li>
           </ul>
-          <p className="quote" style={{ margin: '28px auto 0', fontSize: 26 }}>Let's build something that <em>outlives us</em>.</p>
+          <p className="quote" style={{ margin: '28px auto 0', fontSize: 26 }}>Let's build something that <em>lasts</em>.</p>
         </div>
       </section>
 
@@ -220,8 +218,7 @@ export default function Story() {
             </p>
             <p style={{ marginTop: 14 }}>
               Foundation First launches at the yorCMO Summit and ten-year celebration in Dallas, March 14–16, 2027.
-              Alliance members take part in the book campaign and use it to open doors with prospects and referral
-              partners.
+              Alliance members take part in the book campaign.
             </p>
           </div>
           <div className="card center">
