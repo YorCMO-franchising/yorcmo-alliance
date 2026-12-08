@@ -30,7 +30,7 @@ export default function Home() {
           <div className="grid g4" style={{ marginTop: 26 }}>
             <div className="card"><h3>Keep your brand</h3><p>Build under your own name. The Alliance is behind you, not on your business card.</p></div>
             <div className="card"><h3>Your clients and IP stay yours</h3><p>Your firm, your self-sourced clients and your intellectual property belong to you.</p></div>
-            <div className="card"><h3>One flat membership</h3><p>{OFFERINGS.membership.price} a month. No franchise, no royalties, no cut of your client work.</p></div>
+            <div className="card"><h3>One flat membership</h3><p>{OFFERINGS.membership.price} a month. No royalties and no cut of your client work. Included for current yorCMO CMOs.</p></div>
             <div className="card"><h3>Month to month</h3><p>No long-term agreement. Manage or cancel your membership from your account anytime.</p></div>
           </div>
         </div>
@@ -49,7 +49,7 @@ export default function Home() {
           <div className="grid g4">
             <div className="card"><span className="tag">Leaders</span><h3>CMOs</h3><p>Fractional and operating marketing leaders. Find specialists you trust to deliver, and pass on the work you can't take.</p></div>
             <div className="card"><span className="tag">Specialists</span><h3>Marketing specialists</h3><p>SEO, paid media, content, design, RevOps, analytics. Get in front of the leaders and owners who need what you do.</p></div>
-            <div className="card"><span className="tag">Advisors</span><h3>Consultants</h3><p>Strategy, brand, sales and growth advisors. Productize what you know and license it to members across the Alliance.</p></div>
+            <div className="card"><span className="tag">Advisors</span><h3>Consultants</h3><p>Strategy, brand and sales advisors. Productize what you know and license it to members across the Alliance.</p></div>
             <div className="card"><span className="tag">Builders</span><h3>Marketers going independent</h3><p>Starting out or growing a solo practice into a firm. Build alongside people a few steps ahead of you.</p></div>
           </div>
         </div>
@@ -61,7 +61,7 @@ export default function Home() {
             <div className="kicker">How this started</div>
             <h2>Ten years ago, we bet that great CMOs didn't need to be full-time.</h2>
             <p className="lede">
-              In 2016, Joe Frost founded yorCMO on a simple idea: growing companies need senior marketing
+              In 2016, Joe Frost co-founded yorCMO on a simple idea: growing companies need senior marketing
               leadership, and the best marketing leaders can deliver it to several companies at once.
             </p>
             <p style={{ marginTop: 16 }}>
@@ -91,22 +91,22 @@ export default function Home() {
             <div className="kicker">What the Alliance does</div>
             <h2>Pipeline, leverage, and a market for what you know.</h2>
           </div>
-          <div className="grid g3">
+          <div className="grid g2">
             <div className="card">
               <span className="tag">Leads first</span>
               <h3>Rooms owners already trust</h3>
               <p>
-                Our book campaign, speaking and community help you find where your niche gathers, so you're not
-                hunting alone. Members refer clients to each other, with a suggested 20% first-year and 10%
-                ongoing referral share.
+                Foundation First, our book on the 6 Fundamentals of Marketing, launches at the yorCMO Summit in
+                Dallas in March 2027. The book, speaking and community help you find where your niche gathers, so
+                you're not hunting alone. Members refer clients to each other.
               </p>
             </div>
             <div className="card">
               <span className="tag">Leverage</span>
               <h3>A system that runs without you</h3>
               <p>
-                Cobbler™, our practice workspace, and the FROST framework give you a system for pipeline, delivery
-                and growth, so the firm doesn't depend on you being in every meeting.
+                Cobbler™, our practice workspace, and the FROST framework give you a system for pipeline and
+                delivery, so the firm doesn't depend on you being in every meeting.
               </p>
             </div>
             <div className="card">
@@ -115,6 +115,15 @@ export default function Home() {
               <p>
                 List your services, delivery capacity, playbooks and products for other members, and buy from
                 members who deliver the work the way you would.
+              </p>
+            </div>
+            <div className="card">
+              <span className="tag">CORE</span>
+              <h3>Put what you know to work</h3>
+              <p>
+                CORE was built from 10 years of the 6 Fundamentals in client work. Members can offer CORE to their
+                own clients at one wholesale price and set their own client price, and help build niche versions
+                others can sell.
               </p>
             </div>
           </div>
@@ -132,7 +141,7 @@ export default function Home() {
               the FROST framework for building a fractional firm.
             </p>
             <p style={{ marginTop: 14 }}>
-              Joe founded yorCMO and the Fractional Professionals Association, the country's largest
+              Joe co-founded yorCMO, founded the Fractional Professionals Association, the country's largest
               community of fractional executives, and serves as President of EO Nebraska. He wrote{' '}
               <em>Million Dollar Fractional Firm</em> after watching talented fractionals stay stuck as contractors
               when they had everything they needed to build a firm. FROST is the path Alliance members follow: from
@@ -151,7 +160,7 @@ export default function Home() {
           <div className="section-head">
             <div className="kicker">The path members follow</div>
             <h2>Earn. Scale. Own.</h2>
-            <p className="lede">Three stages built on the five FROST pillars: Focus, Resourcing, Own Your Market, Systems and Transfer Trust. Every quarter we track income, owner delivery hours, repeatable revenue and profit, so you can see the firm growing beyond your own hours.</p>
+            <p className="lede">Three stages built on the five FROST pillars: Focus, Resourcing, Own Your Market, Systems and Transfer Trust. Every quarter we track income, owner delivery hours, repeatable revenue and profit, so you can see the firm earning beyond your own hours.</p>
           </div>
           <div className="grid g3 eso">
             <div className="card"><span className="tag">Focus · Own Your Market</span><h3>Earn</h3><p>Build a repeatable pipeline and steady income through Cobbler, referrals and collaboration with other members.</p></div>
@@ -168,7 +177,8 @@ export default function Home() {
           <p className="lede">
             Certification in the 6 Fundamentals, Cobbler, Microsoft Teams and GoHighLevel, office hours, research,
             roundtables, your directory profile and the member marketplace. {OFFERINGS.membership.price} a month,
-            by application: every member is vetted through a review of their work, an interview and two references.
+            by application. Every new member is vetted through a review of their work, an interview and two
+            references. Current yorCMO CMOs are included and already certified.
           </p>
           <p style={{ marginTop: 26, display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link className="btn dark" href="/apply">Apply to join</Link>
