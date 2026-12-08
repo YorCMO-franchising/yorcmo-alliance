@@ -49,7 +49,7 @@ export default async function Marketplace() {
           <div className="wrap stat-row">
             <div className="stat"><div className="n">{counts.members}</div><div className="l">Active members</div></div>
             <div className="stat"><div className="n">{counts.listings}</div><div className="l">Live listings</div></div>
-            <div className="stat"><div className="n">20% / 10%</div><div className="l">Suggested referral share</div></div>
+            <div className="stat"><div className="n">5 steps</div><div className="l">Vetting for every new member</div></div>
           </div>
         </section>
       )}

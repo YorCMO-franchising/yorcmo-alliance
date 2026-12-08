@@ -52,8 +52,8 @@ export default async function Admin() {
               <tr key={c.id}>
                 <td style={{ whiteSpace: 'nowrap' }}>{new Date(c.created_at).toLocaleDateString('en-US', { dateStyle: 'medium' })}</td>
                 <td><strong>{c.full_name}</strong>{c.firm ? `, ${c.firm}` : ''}<div><a href={`mailto:${c.email}`}>{c.email}</a></div></td>
-                <td>{c.role || '—'}</td>
-                <td style={{ whiteSpace: 'pre-wrap' }}>{c.message || '—'}</td>
+                <td>{c.role || 'Not given'}</td>
+                <td style={{ whiteSpace: 'pre-wrap' }}>{c.message || 'Not given'}</td>
               </tr>
             ))}
           </tbody>

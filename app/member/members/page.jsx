@@ -17,7 +17,7 @@ export default async function Members({ searchParams }) {
   const { data: members } = await query;
   return (
     <>
-      <div className="page-head"><div><div className="kicker">Directory</div><h1>Members</h1><p className="muted">{REFERRAL_TERMS}</p></div></div>
+      <div className="page-head"><div><div className="kicker">Directory</div><h1>Members</h1><p className="muted">Find members by name, firm, city or expertise. {REFERRAL_TERMS}</p></div></div>
       <form className="mk-tools" method="get">
         <input type="search" name="q" defaultValue={q} placeholder="Search by name, firm, city or expertise…" aria-label="Search members" />
         <button className="btn dark" type="submit">Search</button>

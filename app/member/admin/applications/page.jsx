@@ -5,7 +5,7 @@ import { approveApplication, declineApplication, saveReview } from '@/lib/action
 
 export const metadata = { title: 'Applications' };
 
-const fmt = (d) => (d ? new Date(d).toLocaleDateString('en-US', { dateStyle: 'medium' }) : '—');
+const fmt = (d) => (d ? new Date(d).toLocaleDateString('en-US', { dateStyle: 'medium' }) : 'Not yet');
 
 // Business days since a date (Mon–Fri), to keep the 10-day promise visible.
 function businessDaysSince(d) {
@@ -23,7 +23,7 @@ function Detail({ a }) {
     ['Reference 2', [a.ref2_name, a.ref2_email, a.ref2_relationship].filter(Boolean).join(' · ')],
     ['Goals', a.goals],
   ];
-  return <dl>{rows.map(([k, v]) => <Fragment key={k}><dt>{k}</dt><dd>{v || '—'}</dd></Fragment>)}</dl>;
+  return <dl>{rows.map(([k, v]) => <Fragment key={k}><dt>{k}</dt><dd>{v || 'Not given'}</dd></Fragment>)}</dl>;
 }
 
 export default async function Applications({ searchParams }) {

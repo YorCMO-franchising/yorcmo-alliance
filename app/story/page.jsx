@@ -27,7 +27,7 @@ export default function Story() {
                 many of the best CMOs don't want to give one company all of their time.
               </p>
               <p>
-                Joe Frost founded yorCMO to connect the two: experienced CMOs who join a leadership team for a
+                Joe Frost co-founded yorCMO to connect the two: experienced CMOs who join a leadership team for a
                 fraction of the time, and stay accountable for the results every week.
               </p>
               <p>
@@ -95,7 +95,7 @@ export default function Story() {
               </p>
               <dl className="statements light">
                 <dt>PURPOSE</dt><dd>Create wealth for marketing entrepreneurs.</dd>
-                <dt>VISION</dt><dd>Become the most trusted platform for building independently owned marketing enterprises.</dd>
+                <dt>VISION</dt><dd>Become the most trusted home for building independently owned marketing enterprises.</dd>
                 <dt>MISSION</dt><dd>Multiply the expertise of exceptional marketing leaders through collective leverage.</dd>
                 <dt>PROMISE</dt><dd>Earn today. Scale tomorrow. Own what you build.</dd>
               </dl>
@@ -117,7 +117,7 @@ export default function Story() {
             <p style={{ marginTop: 14 }}>
               He built HomeSmartz, a mortgage brokerage that thrived on distributed trust, and Frost Media Group, where
               two decades of film crews (specialists assembled for the project, trusted with their craft, dissolved at
-              the wrap) showed him the original decentralized workforce. Then came yorCMO, the Fractional
+              the wrap) showed him how well a team of independent specialists can work. Then came yorCMO, the Fractional
               Professionals Association, the country's largest community of fractional executives, and Guided
               Outsourcing, which builds skilled global teams.
             </p>
@@ -173,7 +173,7 @@ export default function Story() {
               ['R', 'Resourcing', 'The engine of scale', 'Scale', 'Build your bench: team, peers, partners, vendors and lead sources. Do only what only you can do. Everything else is a resourcing decision.'],
               ['O', 'Own Your Market', 'Authority over attention', 'Earn', 'Become the category-of-one in your niche with a signature framework, offer and content. You don\'t win because you\'re talented. You win because you\'re known.'],
               ['S', 'Systems', 'Built to scale without you', 'Scale', 'Workflows, SOPs, evergreen engines and AI workers, so you shift from operator to owner. Your future firm is human, outsourced and AI.'],
-              ['T', 'Transfer Trust', 'From person to platform', 'Own', 'Move trust from you, to your systems, to your team, to your firm, until clients trust the firm, not just you.'],
+              ['T', 'Transfer Trust', 'From person to firm', 'Own', 'Move trust from you, to your systems, to your team, to your firm, until clients trust the firm, not just you.'],
             ].map(([l, name, sub, stage, body]) => (
               <div className="card frost-card" key={l}>
                 <div className="frost-letter">{l}</div>
@@ -217,7 +217,7 @@ export default function Story() {
               themselves, or bring in a CMO to help.
             </p>
             <p style={{ marginTop: 14 }}>
-              Foundation First launches at the yorCMO Summit and ten-year celebration in Dallas, March 14–16, 2027.
+              Foundation First launches at the yorCMO Summit and ten-year celebration in Dallas, March 14 to 16, 2027.
               Alliance members take part in the book campaign.
             </p>
           </div>

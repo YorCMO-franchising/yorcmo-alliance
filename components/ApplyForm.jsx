@@ -48,7 +48,7 @@ export default function ApplyForm() {
         <div className="row3" key={n}>
           <div><label htmlFor={`r${n}n`}>Reference {n} name</label><input id={`r${n}n`} name={`ref${n}_name`} required /></div>
           <div><label htmlFor={`r${n}e`}>Email</label><input id={`r${n}e`} name={`ref${n}_email`} type="email" required /></div>
-          <div><label htmlFor={`r${n}r`}>Relationship</label><input id={`r${n}r`} name={`ref${n}_relationship`} placeholder="e.g. Client, 2022–24" /></div>
+          <div><label htmlFor={`r${n}r`}>Relationship</label><input id={`r${n}r`} name={`ref${n}_relationship`} placeholder="e.g. Client, 2022 to 2024" /></div>
         </div>
       ))}
 
