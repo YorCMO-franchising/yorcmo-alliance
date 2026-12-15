@@ -8,10 +8,9 @@ export default function Home() {
       <section className="hero">
         <div className="wrap">
           <div className="kicker">The yorCMO Alliance</div>
-          <h1>Earn the Credential <em>Owners Will Ask For.</em></h1>
+          <h1>Earn the Credential <em>Behind yorCMO Client Work.</em></h1>
           <p className="lede">
-            Get certified in the 6 Fundamentals of Marketing, the standard behind yorCMO client work since 2017 and the book
-            Foundation First. Certified CMOs earn trust faster, get referrals from each other, and keep their firms and clients their own.
+            Get certified in the 6 Fundamentals of Marketing, the standard behind yorCMO client work since 2017 and the book Foundation First. Join a community of certified CMOs who refer clients to each other and keep their firms and clients their own.
           </p>
           <div className="ctas">
             <Link className="btn" href="/apply">Apply for Certification</Link>
