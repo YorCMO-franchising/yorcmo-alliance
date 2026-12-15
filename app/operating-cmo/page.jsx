@@ -9,7 +9,7 @@ export default function OperatingCMO() {
         <div className="wrap">
           <div className="kicker">A different job</div>
           <h1>Not a better fractional. <em>A different job.</em></h1>
-          <p className="lede">The Role Certified CMOs Are Built For. Operating is what that CMO does: own the decisions, build the team and the system, and answer for the work every week.</p>
+          <p className="lede">This is the role certified CMOs are built for. Operating is what that CMO does: own the decisions, build the team and the system, and answer for the work every week.</p>
         </div>
       </section>
       <section className="white">
