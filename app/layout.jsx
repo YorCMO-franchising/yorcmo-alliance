@@ -3,8 +3,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
 export const metadata = {
-  title: { default: 'yorCMO Alliance | Earn today. Scale tomorrow. Own what you build.', template: '%s · yorCMO Alliance' },
-  description: 'Founded by Joe Frost, the yorCMO Alliance is a community for marketing entrepreneurs (CMOs, marketers, specialists and consultants) building firms they own: pipeline, the FROST framework, community and a member marketplace.',
+  title: { default: 'yorCMO Alliance | Certification in the 6 Fundamentals of Marketing', template: '%s · yorCMO Alliance' },
+  description: 'Founded by Joe Frost in 2017, the yorCMO Alliance is where CMOs get certified in the 6 Fundamentals of Marketing, the standard behind yorCMO client work and the book Foundation First.',
 };
 
 export default function RootLayout({ children }) {
