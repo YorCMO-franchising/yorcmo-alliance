@@ -5,8 +5,9 @@ import VettingSteps from '@/components/VettingSteps';
 export const metadata = { title: 'Membership' };
 
 const FAQ = [
-  ['Who is the Alliance for?', 'Marketing entrepreneurs: fractional and operating CMOs, marketing specialists, consultants and advisors, and marketers building a practice of their own. Members are building a firm they own, not just a calendar of hours.'],
+  ['Who is the Alliance for?', 'CMOs, fractional or operating, who want to earn certification in the 6 Fundamentals of Marketing and work alongside other certified CMOs.'],
   ['Do I keep my own brand and clients?', 'Yes. You build under your own name. Your firm, your self-sourced clients and your intellectual property stay yours. The membership is one flat monthly fee, with no royalties and no cut of your client work.'],
+  ['How do I get certified?', 'Apply to join. We review your work, interview you and speak with your references, and you hear from us within 10 business days. Once you are a member, membership includes self-paced, online certification in the 6 Fundamentals of Marketing. If you are a current yorCMO CMO who has completed yorCMO training, you are already certified.'],
   ['Who is behind it?', 'The Alliance was founded by Joe Frost, who founded yorCMO in 2017 and the Fractional Professionals Association, created the FROST framework and wrote Million Dollar Fractional Firm. FROST is the path members follow, supported by office hours, roundtables and the member community.'],
   ['How does joining work?', `Membership is by application. You apply, share work samples and two references, and pay a ${APPLICATION.fee} application fee. We review your work, interview you and speak with your references, and you hear from us within ${APPLICATION.decisionDays} business days.`],
   ['What happens to the application fee?', `If you're accepted, it covers your first month. Membership then renews at ${OFFERINGS.membership.price} a month on the same card, and you can manage or cancel it from your account. If you're not accepted, we refund the full ${APPLICATION.fee}.`],
@@ -20,8 +21,8 @@ export default function Membership() {
       <section className="hero page-hero">
         <div className="wrap">
           <div className="kicker">Alliance membership</div>
-          <h1>Build your practice on the 6 Fundamentals and a community that backs you.</h1>
-          <p className="lede">Everything you need to build pipeline, deliver through a system, and turn what you know into something you own, guided by founder Joe Frost's FROST framework.</p>
+          <h1>Get Certified in the 6 Fundamentals of Marketing.</h1>
+          <p className="lede">Certification in the 6 Fundamentals of Marketing, the standard behind yorCMO client work since 2017 and the book Foundation First, with a community of certified CMOs who refer clients to each other.</p>
         </div>
       </section>
 
@@ -44,7 +45,7 @@ export default function Membership() {
             <div className="price">{OFFERINGS.membership.price} <small>{OFFERINGS.membership.unit}</small></div>
             <p>{OFFERINGS.membership.summary}</p>
             <p className="small" style={{ marginTop: 10, color: '#dfe5ee' }}>By application. {APPLICATION.fee} application fee, refunded if you're not accepted, covers your first month if you are.</p>
-            <Link className="btn" href="/apply">Apply now</Link>
+            <Link className="btn" href="/apply">Apply for Certification</Link>
             <p className="small" style={{ marginTop: 12, textAlign: 'center' }}><Link href="/talk" style={{ color: '#dfe5ee' }}>Prefer to talk first? Request a call</Link></p>
             <p className="small" style={{ marginTop: 14, color: '#95a2b5' }}>Billed monthly through Stripe after your first month.</p>
           </aside>
@@ -55,7 +56,7 @@ export default function Membership() {
         <div className="wrap split">
           <div>
             <div className="kicker">How to join</div>
-            <h2>Membership is by application.</h2>
+            <h2>Certification starts with an application.</h2>
             <p className="lede" style={{ color: '#dfe5ee' }}>
               Every member is vetted, so when you refer work, buy from the marketplace or bring a member into a
               client, you know the bar they've cleared.
@@ -76,7 +77,7 @@ export default function Membership() {
               <p>{a}</p>
             </div>
           ))}
-          <p style={{ marginTop: 24, display: 'flex', gap: 12, flexWrap: 'wrap' }}><Link className="btn dark" href="/apply">Apply to join</Link><Link className="btn outline" href="/talk">Talk to us first</Link></p>
+          <p style={{ marginTop: 24, display: 'flex', gap: 12, flexWrap: 'wrap' }}><Link className="btn dark" href="/apply">Apply for Certification</Link><Link className="btn outline" href="/talk">Talk to us first</Link></p>
         </div>
       </section>
     </>
