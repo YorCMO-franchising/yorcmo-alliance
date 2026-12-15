@@ -44,7 +44,7 @@ export default async function Marketplace() {
         </div>
       </section>
 
-      {counts && (
+      {counts && (counts.listings > 0 || counts.members > 0) && (
         <section style={{ padding: '36px 0 0' }}>
           <div className="wrap stat-row">
             <div className="stat"><div className="n">{counts.members}</div><div className="l">Active members</div></div>
