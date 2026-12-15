@@ -14,7 +14,7 @@ export default async function Header() {
           <Link href="/story">Our story</Link>
           <Link href="/membership">Membership</Link>
           <Link href="/marketplace">Marketplace</Link>
-          <Link href="/#who">Who it's for</Link>
+          <Link href="/#who">The community</Link>
           {session ? (
             <>
               <Link href={member ? '/member' : '/account'}>{member ? 'Member area' : 'My account'}</Link>
@@ -25,7 +25,7 @@ export default async function Header() {
           ) : (
             <>
               <Link href="/login">Sign in</Link>
-              <Link className="btn" href="/apply">Apply to join</Link>
+              <Link className="btn" href="/apply">Apply for Certification</Link>
             </>
           )}
         </nav>
