@@ -3,7 +3,7 @@ import { FROST_SITE, JOE_PHOTO, JOE_SITE } from '@/lib/founder';
 
 export const metadata = {
   title: 'Our story',
-  description: 'How yorCMO started in 2016, what ten years of fractional CMOs taught us, and why Joe Frost built the Alliance.',
+  description: 'How yorCMO started in 2017, what ten years of fractional CMOs taught us, and why Joe Frost built the Alliance.',
 };
 
 export default function Story() {
@@ -19,7 +19,7 @@ export default function Story() {
       <section className="white">
         <div className="wrap story">
           <div className="chapter">
-            <div className="when">2016</div>
+            <div className="when">2017</div>
             <div>
               <h2>The bet</h2>
               <p>
@@ -27,7 +27,7 @@ export default function Story() {
                 many of the best CMOs don't want to give one company all of their time.
               </p>
               <p>
-                Joe Frost co-founded yorCMO to connect the two: experienced CMOs who join a leadership team for a
+                Joe Frost founded yorCMO to connect the two: experienced CMOs who join a leadership team for a
                 fraction of the time, and stay accountable for the results every week.
               </p>
               <p>
@@ -89,7 +89,7 @@ export default function Story() {
                 calendar. The Alliance is the community where they do it together.
               </p>
               <p>
-                The Alliance puts leads first, with a book, speaking and a community that put members in rooms owners
+                The Alliance helps members get in front of owners, with Foundation First, speaking and a community that put members in rooms owners
                 already trust. It gives members leverage through Cobbler and the FROST framework, and a marketplace to sell what they
                 know to each other.
               </p>

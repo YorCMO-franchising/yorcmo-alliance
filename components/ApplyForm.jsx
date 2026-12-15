@@ -62,7 +62,7 @@ export default function ApplyForm() {
       <div className="fee-box">
         <strong>Application fee: {APPLICATION.fee}</strong>
         <ul>
-          <li>Accepted? Your fee covers your first month. Membership then renews at {APPLICATION.fee}/month on the same card.</li>
+          <li>Accepted? Your fee covers your first month. Membership then renews at {APPLICATION.fee} a month on the same card.</li>
           <li>Not accepted? We refund the full {APPLICATION.fee}.</li>
           <li>You'll hear from us within {APPLICATION.decisionDays} business days.</li>
         </ul>

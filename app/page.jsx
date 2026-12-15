@@ -8,12 +8,12 @@ export default function Home() {
       <section className="hero">
         <div className="wrap">
           <div className="kicker">The yorCMO Alliance</div>
-          <h1>You build value for everyone but yourself. <em>Start building your own.</em></h1>
+          <h1>Stop building value for everyone but yourself. <em>Start building your own.</em></h1>
           <p className="lede">
             Every company that hires you counts on your expertise to build value in its business. When you stop
             showing up, the pay stops, and the value you built stays with them. The Alliance is a community for
             marketing entrepreneurs (CMOs, marketers, specialists and consultants) who want what they know to build
-            something they own.
+            something they own. It runs on the 6 Fundamentals of Marketing, the standard yorCMO has used since 2017, and on more than 25 yorCMO CMOs who back each other.
           </p>
           <div className="ctas">
             <Link className="btn" href="/apply">Apply to join</Link>
@@ -59,9 +59,9 @@ export default function Home() {
         <div className="wrap split">
           <div>
             <div className="kicker">How this started</div>
-            <h2>Ten years ago, we bet that great CMOs didn't need to be full-time.</h2>
+            <h2>In 2017, we bet that great CMOs didn't need to be full-time.</h2>
             <p className="lede">
-              In 2016, Joe Frost co-founded yorCMO on a simple idea: growing companies need senior marketing
+              In 2017, Joe Frost founded yorCMO on a simple idea: growing companies need senior marketing
               leadership, and the best marketing leaders can deliver it to several companies at once.
             </p>
             <p style={{ marginTop: 16 }}>
@@ -78,7 +78,7 @@ export default function Home() {
             <p style={{ marginTop: 22 }}><Link href="/story">The full story →</Link></p>
           </div>
           <div className="grid">
-            <div className="card"><span className="stat-n">2016</span><p>yorCMO founded to bring senior marketing leadership to growing companies</p></div>
+            <div className="card"><span className="stat-n">2017</span><p>yorCMO founded to bring senior marketing leadership to growing companies</p></div>
             <div className="card"><span className="stat-n">6</span><p>Fundamentals of Marketing: the system yorCMO CMOs run with owners</p></div>
             <div className="card"><span className="stat-n">10 years</span><p>celebrated at the yorCMO Summit in Dallas, March 2027</p></div>
           </div>
@@ -93,7 +93,7 @@ export default function Home() {
           </div>
           <div className="grid g2">
             <div className="card">
-              <span className="tag">Leads first</span>
+              <span className="tag">Pipeline</span>
               <h3>Rooms owners already trust</h3>
               <p>
                 Foundation First, our book on the 6 Fundamentals of Marketing, launches at the yorCMO Summit in
@@ -121,9 +121,8 @@ export default function Home() {
               <span className="tag">CORE</span>
               <h3>Put what you know to work</h3>
               <p>
-                CORE was built from 10 years of the 6 Fundamentals in client work. Members can offer CORE to their
-                own clients at one wholesale price and set their own client price, and help build niche versions
-                others can sell.
+                The yorCMO CORE Marketing System was built from 10 years of the 6 Fundamentals in client work. With CORE,
+                members can put their own know-how to work for clients without being in every meeting.
               </p>
             </div>
           </div>
@@ -141,7 +140,7 @@ export default function Home() {
               the FROST framework for building a fractional firm.
             </p>
             <p style={{ marginTop: 14 }}>
-              Joe co-founded yorCMO, founded the Fractional Professionals Association, the country's largest
+              Joe founded yorCMO and the Fractional Professionals Association, the country's largest
               community of fractional executives, and serves as President of EO Nebraska. He wrote{' '}
               <em>Million Dollar Fractional Firm</em> after watching talented fractionals stay stuck as contractors
               when they had everything they needed to build a firm. FROST is the path Alliance members follow: from
