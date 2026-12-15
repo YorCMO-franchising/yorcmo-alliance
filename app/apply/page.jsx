@@ -4,7 +4,7 @@ import VettingSteps from '@/components/VettingSteps';
 import { getSession, isActive } from '@/lib/auth';
 import { redirect } from 'next/navigation';
 
-export const metadata = { title: 'Apply to join' };
+export const metadata = { title: 'Apply for Certification' };
 
 export default async function Apply({ searchParams }) {
   const sp = await searchParams;
@@ -14,10 +14,10 @@ export default async function Apply({ searchParams }) {
     <section>
       <div className="wrap split">
         <div>
-          <div className="kicker">Apply to join</div>
-          <h1 style={{ fontSize: 'clamp(32px,4vw,46px)' }}>Membership is by application.</h1>
+          <div className="kicker">Apply for Certification</div>
+          <h1 style={{ fontSize: 'clamp(32px,4vw,46px)' }}>Certification starts with an application.</h1>
           <p className="lede" style={{ marginTop: 14 }}>
-            Every member is vetted, so when you refer work, buy from the marketplace or bring someone into a client,
+            Certification in the 6 Fundamentals of Marketing is for CMOs. Every applicant is vetted, so when you refer work, buy from the marketplace or bring someone into a client,
             you know the bar they've cleared.
           </p>
           <h2 style={{ fontSize: 24, marginTop: 34 }}>How it works</h2>

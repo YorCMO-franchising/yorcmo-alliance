@@ -8,7 +8,7 @@ export default function Submitted() {
     <div className="wrap">
       <div className="narrow auth-card card">
         <div className="kicker">Application received</div>
-        <h1>Thank you for applying.</h1>
+        <h1>Thank you for applying for certification.</h1>
         <p style={{ margin: '12px 0' }}>Your {APPLICATION.fee} application fee is paid and your application is in the review queue. Here's what happens next:</p>
         <ol style={{ margin: '0 0 0 20px' }}>
           <li>We review your application and work samples.</li>

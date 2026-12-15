@@ -12,7 +12,7 @@ export default function Story() {
       <section className="hero page-hero">
         <div className="wrap">
           <div className="kicker">Our story</div>
-          <h1>We spent ten years helping CMOs go independent. <em>Now we help every marketing entrepreneur own what they build.</em></h1>
+          <h1>We spent ten years helping CMOs go independent. <em>Now we help CMOs earn certification in the 6 Fundamentals.</em></h1>
         </div>
       </section>
 
@@ -79,14 +79,12 @@ export default function Story() {
             <div>
               <h2>The Alliance</h2>
               <p>
-                Those problems were never just a CMO problem. The SEO specialist, the brand consultant, the content
-                strategist and the marketer going out on their own all live them too. And they need each other:
-                leaders need trusted hands to deliver, and specialists need the work leaders bring in.
+                Those problems kept coming up for the CMOs we worked with, and the CMOs who lived them needed each other.
               </p>
               <p>
-                So we're spending the next decade on a different goal: helping marketing entrepreneurs build firms
-                with their own clients, their own intellectual property, and delivery that doesn't depend on their
-                calendar. The Alliance is the community where they do it together.
+                So we're spending the next decade helping CMOs build firms with their own clients, their own
+                intellectual property, and delivery that doesn't depend on their calendar. The Alliance is where CMOs
+                earn certification in the 6 Fundamentals of Marketing and work alongside other certified CMOs.
               </p>
               <p>
                 The Alliance helps members get in front of owners, with Foundation First, speaking and a community that put members in rooms owners
@@ -94,10 +92,10 @@ export default function Story() {
                 know to each other.
               </p>
               <dl className="statements light">
-                <dt>PURPOSE</dt><dd>Create wealth for marketing entrepreneurs.</dd>
+                <dt>PURPOSE</dt><dd>Help CMOs earn and carry the 6 Fundamentals of Marketing certification.</dd>
                 <dt>VISION</dt><dd>Become the most trusted home for building independently owned marketing enterprises.</dd>
                 <dt>MISSION</dt><dd>Multiply the expertise of exceptional marketing leaders through collective leverage.</dd>
-                <dt>PROMISE</dt><dd>Earn today. Scale tomorrow. Own what you build.</dd>
+                <dt>PROMISE</dt><dd>A standard worth earning, and a community of CMOs who hold it together.</dd>
               </dl>
             </div>
           </div>
@@ -224,7 +222,7 @@ export default function Story() {
           <div className="card center">
             <h3>Help us write the next ten years.</h3>
             <p>The Alliance is for marketing leaders who are ready to stop competing on hours and start building something they own.</p>
-            <p style={{ marginTop: 20 }}><Link className="btn dark block" href="/apply">Apply to join</Link></p>
+            <p style={{ marginTop: 20 }}><Link className="btn dark block" href="/apply">Apply for Certification</Link></p>
           </div>
         </div>
       </section>

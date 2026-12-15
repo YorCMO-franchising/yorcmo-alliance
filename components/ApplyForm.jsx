@@ -25,9 +25,6 @@ export default function ApplyForm() {
           <select id="a-role" name="role" required defaultValue="">
             <option value="" disabled>Choose one</option>
             <option>CMO (fractional or operating)</option>
-            <option>Marketing specialist</option>
-            <option>Consultant or advisor</option>
-            <option>Marketer going independent</option>
             <option>Other</option>
           </select>
         </div>
@@ -53,7 +50,7 @@ export default function ApplyForm() {
       ))}
 
       <h3 style={{ marginTop: 10 }}>Your goals</h3>
-      <div><label htmlFor="a-goals">What do you want to build, and what do you want from the Alliance?</label><textarea id="a-goals" name="goals" required /></div>
+      <div><label htmlFor="a-goals">Why do you want to earn certification, and what do you want from the Alliance?</label><textarea id="a-goals" name="goals" required /></div>
 
       <div style={{ position: 'absolute', left: '-9999px' }} aria-hidden="true">
         <label htmlFor="a-company">Company</label><input id="a-company" name="company" tabIndex={-1} autoComplete="off" />
