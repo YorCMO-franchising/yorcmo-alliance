@@ -92,7 +92,7 @@ export default function Story() {
                 know to each other.
               </p>
               <dl className="statements light">
-                <dt>PURPOSE</dt><dd>Help CMOs earn and carry the 6 Fundamentals of Marketing certification.</dd>
+                <dt>PURPOSE</dt><dd>Make the 6 Fundamentals the standard owners trust, and the CMOs who hold it the ones they hire.</dd>
                 <dt>VISION</dt><dd>Become the most trusted home for building independently owned marketing enterprises.</dd>
                 <dt>MISSION</dt><dd>Multiply the expertise of exceptional marketing leaders through collective leverage.</dd>
                 <dt>PROMISE</dt><dd>A standard worth earning, and a community of CMOs who hold it together.</dd>
