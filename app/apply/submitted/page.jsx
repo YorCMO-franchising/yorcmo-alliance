@@ -12,7 +12,7 @@ export default function Submitted() {
         <p style={{ margin: '12px 0' }}>Your {APPLICATION.fee} application fee is paid and your application is in the review queue. Here's what happens next:</p>
         <ol style={{ margin: '0 0 0 20px' }}>
           <li>We review your application and work samples.</li>
-          <li>We email you to schedule a short call.</li>
+          <li>We email you to schedule a 30-minute interview.</li>
           <li>We contact your two references.</li>
           <li>You get our decision within {APPLICATION.decisionDays} business days.</li>
         </ol>
