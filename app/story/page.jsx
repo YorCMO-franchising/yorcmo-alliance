@@ -32,7 +32,7 @@ export default function Story() {
               </p>
               <p>
                 To make the work repeatable, we built a shared system, the <strong>6 Fundamentals of Marketing</strong>,
-                so every CMO ran the same proven playbook, and every owner knew what they were getting.
+                so every CMO ran the same playbook, and every owner knew what they were getting.
               </p>
             </div>
           </div>
@@ -58,9 +58,7 @@ export default function Story() {
             <div>
               <h2>Two problems that wouldn't go away</h2>
               <p>
-                <strong>Pipeline.</strong> The work was excellent; finding the next client wasn't. As one CMO put it
-                to us: "I don't have a pipeline. That's the biggest issue." Many had done unpaid work for referral
-                partners and still never ended up in front of buyers.
+                <strong>Pipeline.</strong> The work was excellent; finding the next client wasn't.
               </p>
               <p>
                 <strong>Value that walks out the door.</strong> Every company that hires an independent marketer counts
@@ -109,20 +107,19 @@ export default function Story() {
             <div className="kicker">Founder</div>
             <h2>Meet Joe Frost</h2>
             <p className="lede" style={{ color: '#dfe5ee' }}>
-              A 7× founder, Joe has spent 25 years as an entrepreneur, building companies where trusted specialists
+              Joe founded yorCMO in 2017 and is an entrepreneur, building companies where trusted specialists
               come together to do great work.
             </p>
             <p style={{ marginTop: 14 }}>
               He built HomeSmartz, a mortgage brokerage that thrived on distributed trust, and Frost Media Group, where
               two decades of film crews (specialists assembled for the project, trusted with their craft, dissolved at
               the wrap) showed him how well a team of independent specialists can work. Then came yorCMO, the Fractional
-              Professionals Association, the country's largest community of fractional executives, and Guided
+              Professionals Association, and Guided
               Outsourcing, which builds skilled global teams.
             </p>
             <p>
               An MBA with a background in chemical engineering, Joe is a university professor of entrepreneurship,
-              President of Entrepreneurs' Organization (EO) Nebraska, and a keynote speaker on the future of work on
-              three continents. He hosts The Fractional C-Suite Retreat podcast, with 85+ episodes, and the weekly Cup
+              President of Entrepreneurs' Organization (EO) Nebraska, and a keynote speaker on the future of work. He hosts The Fractional C-Suite Retreat podcast and the weekly Cup
               of Joe on LinkedIn Live. He wrote <em>New Media Habits</em> and <em>Million Dollar Fractional Firm</em>,
               the complete FROST framework, and coaches a select group of fractional executives 1:1, by application.
               Friends call him "Omaha Joe."
@@ -215,7 +212,6 @@ export default function Story() {
               themselves, or bring in a CMO to help.
             </p>
             <p style={{ marginTop: 14 }}>
-              Foundation First launches at the yorCMO Summit and ten-year celebration in Dallas, March 14 to 16, 2027.
               Alliance members take part in the book campaign.
             </p>
           </div>

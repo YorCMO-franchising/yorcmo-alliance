@@ -66,7 +66,7 @@ export default function Home() {
           <ol className="steps">
             <li><strong>Apply</strong><span>Tell us about your experience, share work samples and give two references, and pay the application fee.</span></li>
             <li><strong>Work review</strong><span>The yorCMO team reviews your application and work samples.</span></li>
-            <li><strong>Interview</strong><span>A 30-minute call about fit, values and what you want to build.</span></li>
+            <li><strong>Interview</strong><span>A short call about fit, values and what you want to build.</span></li>
             <li><strong>References</strong><span>We speak with the two client or peer references you provide.</span></li>
             <li><strong>Decision</strong><span>You hear from us within 10 business days.</span></li>
             <li><strong>Certification</strong><span>Once you're a member, membership includes self-paced, online certification in the 6 Fundamentals of Marketing.</span></li>
@@ -90,8 +90,7 @@ export default function Home() {
           <div className="kicker">Foundation First</div>
           <h2>Foundation First</h2>
           <p className="lede">
-            Foundation First, our book on the 6 Fundamentals of Marketing, launches at the yorCMO Summit and 10-year celebration in
-            Dallas, March 14 to 16, 2027. It gives owners the standard in plain words. Alliance members take part in the book campaign.
+            Foundation First, our book on the 6 Fundamentals of Marketing, gives owners the standard in plain words. Alliance members take part in the book campaign.
           </p>
         </div>
       </section>
@@ -129,7 +128,7 @@ export default function Home() {
             <h2>Joe Frost</h2>
             <p style={{ marginTop: 14 }}>
               Joe founded yorCMO in 2017, and yorCMO CMOs have run the 6 Fundamentals of Marketing with clients ever since. He also
-              founded the Fractional Professionals Association, the country's largest community of fractional executives, and serves as
+              founded the Fractional Professionals Association and serves as
               President of EO Nebraska.
             </p>
             <blockquote className="founder-quote">

@@ -23,7 +23,7 @@ export default async function Apply({ searchParams }) {
           <h2 style={{ fontSize: 24, marginTop: 34 }}>How it works</h2>
           <VettingSteps />
           <p className="small muted" style={{ marginTop: 18 }}>
-            Want to talk before you apply? <Link href="/talk">Request a 20-minute call</Link>.
+            Want to talk before you apply? <Link href="/talk">Request a short call</Link>.
             Already a member? <Link href="/login">Sign in</Link>.
           </p>
         </div>

@@ -18,7 +18,7 @@ export default function OperatingCMO() {
             <div className="kicker">What you walk into</div>
             <h2>The marketing reset.</h2>
             <p className="lede">When the person running marketing leaves, the owner's marketing starts over.</p>
-            <p style={{ marginTop: 16 }}>A certified CMO ends the reset. You take a seat at the leadership table, build the work on the 6 Fundamentals of Marketing so it holds when people change, and run it every week. We're calling that the Operating CMO for now.</p>
+            <p style={{ marginTop: 16 }}>A certified CMO is built to end the reset. You take a seat at the leadership table, build the work on the 6 Fundamentals of Marketing so it holds when people change, and run it every week. We're calling that the Operating CMO for now.</p>
           </div>
           <div className="grid">
             <div className="card"><span className="tag">01</span><h3>You lead at the table</h3><p>Own the decisions and answer for the results.</p></div>
