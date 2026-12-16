@@ -20,7 +20,7 @@ export default function Membership() {
     <>
       <section className="hero page-hero">
         <div className="wrap">
-          <div className="kicker">Alliance membership</div>
+          <div className="kicker">Certification and membership</div>
           <h1>Get Certified in the 6 Fundamentals of Marketing.</h1>
           <p className="lede">Certification in the 6 Fundamentals of Marketing, the standard behind yorCMO client work since 2017 and the upcoming book Foundation First, with a community of certified CMOs who refer clients to each other.</p>
         </div>
@@ -29,7 +29,7 @@ export default function Membership() {
       <section>
         <div className="wrap split">
           <div>
-            <h2>What's included</h2>
+            <h2>What certification and membership include</h2>
             <ul className="checks" style={{ marginTop: 18 }}>
               {MEMBERSHIP_INCLUDES.map((i) => <li key={i}>{i}</li>)}
             </ul>
@@ -40,13 +40,12 @@ export default function Membership() {
           </div>
 
           <aside className="price-card">
-            <div className="kicker">Alliance membership</div>
+            <div className="kicker">Certification and membership</div>
             <h3>All included.</h3>
             <div className="price">{OFFERINGS.membership.price} <small>{OFFERINGS.membership.unit}</small></div>
             <p>{OFFERINGS.membership.summary}</p>
             <p className="small" style={{ marginTop: 10, color: '#dfe5ee' }}>By application. {APPLICATION.fee} application fee, refunded if you're not accepted, covers your first month if you are.</p>
             <Link className="btn" href="/apply">Apply for Certification</Link>
-            <p className="small" style={{ marginTop: 12, textAlign: 'center' }}><Link href="/talk" style={{ color: '#dfe5ee' }}>Prefer to talk first? Request a call</Link></p>
             <p className="small" style={{ marginTop: 14, color: '#95a2b5' }}>Billed monthly through Stripe after your first month.</p>
           </aside>
         </div>
@@ -61,7 +60,6 @@ export default function Membership() {
               Every member is vetted, so when you refer work, buy from the marketplace or bring a member into a
               client, you know the bar they've cleared.
             </p>
-            <p style={{ marginTop: 22 }}><Link className="btn" href="/apply">Apply for Certification</Link></p>
           </div>
           <VettingSteps dark />
         </div>
@@ -77,7 +75,6 @@ export default function Membership() {
               <p>{a}</p>
             </div>
           ))}
-          <p style={{ marginTop: 24, display: 'flex', gap: 12, flexWrap: 'wrap' }}><Link className="btn dark" href="/apply">Apply for Certification</Link><Link className="btn outline" href="/talk">Talk to us first</Link></p>
         </div>
       </section>
     </>

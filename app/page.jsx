@@ -14,14 +14,13 @@ export default function Home() {
           </p>
           <div className="ctas">
             <Link className="btn" href="/apply">Apply for Certification</Link>
-            <Link className="btn ghost" href="/talk">Talk to us first</Link>
           </div>
         </div>
       </section>
 
-      <section>
+      <section id="why">
         <div className="wrap narrow" style={{ maxWidth: 820 }}>
-          <div className="kicker">Why a standard matters</div>
+          <div className="kicker">Why certification matters</div>
           <h2>Earn trust before the work begins.</h2>
           <p className="lede">
             An owner can't judge a marketing plan before buying it. Most owners aren't marketers, and a good pitch and a good
@@ -52,12 +51,15 @@ export default function Home() {
         </div>
       </section>
 
-      <section>
+      <section id="how">
         <div className="wrap split">
           <div>
-            <div className="kicker">The path to certification</div>
+            <div className="kicker">How you earn it</div>
             <h2>What it takes to earn it.</h2>
             <p className="lede">Certification isn't handed out with a sign-up. Here is the path as it stands today.</p>
+            <p className="small muted" style={{ marginTop: 16 }}>
+              Want to talk before you apply? <Link href="/talk">Request a 20-minute call</Link>.
+            </p>
           </div>
           <ol className="steps">
             <li><strong>Apply</strong><span>Tell us about your experience, share work samples and give two references, and pay the application fee.</span></li>
@@ -72,12 +74,34 @@ export default function Home() {
 
       <section className="white" id="who">
         <div className="wrap narrow" style={{ maxWidth: 820 }}>
-          <div className="kicker">The community</div>
-          <h2>Work alongside CMOs held to the same standard.</h2>
+          <div className="kicker">What certified members get</div>
+          <h2>What membership includes.</h2>
           <p className="lede">
-            More than 25 yorCMO CMOs have run the 6 Fundamentals with clients. In the Alliance, certified CMOs learn from each other,
-            deliver together when a client needs more than one calendar, and share what works. Members refer clients to each other.
+            More than 25 yorCMO CMOs have run the 6 Fundamentals with clients. Once you're certified, membership brings you:
           </p>
+          <ul className="checks" style={{ marginTop: 18 }}>
+            <li>
+              <strong>CORE.</strong> The yorCMO CORE Marketing System was built from 10 years of the 6 Fundamentals in client work. CORE helps a certified CMO
+              run the standard with clients week after week. The moat is the standard and the CMOs certified in it. CORE is how they deliver it.
+            </li>
+            <li>
+              <strong>The member marketplace.</strong> List your services, delivery capacity, playbooks and products for other members, and buy from members who deliver the work the way you would. Members refer clients to each other.
+            </li>
+            <li>
+              <strong>The community.</strong> In the Alliance, certified CMOs learn from each other,
+              deliver together when a client needs more than one calendar, and share what works.
+            </li>
+            <li>
+              <strong>Your firm and clients stay yours.</strong> Build under your own name. Your firm, your self-sourced clients and your intellectual property belong to you.
+            </li>
+            <li>
+              <strong>One flat membership.</strong> {OFFERINGS.membership.price} a month. No royalties and no cut of your client work.
+            </li>
+            <li>
+              <strong>Month to month.</strong> No long-term agreement. Manage or cancel your membership from your account anytime.
+            </li>
+          </ul>
+          <p style={{ marginTop: 22 }}>Membership is by application. Every new member is vetted through a review of their work, an interview and two references.</p>
         </div>
       </section>
 
@@ -88,31 +112,6 @@ export default function Home() {
           <p className="lede">
             Foundation First, our upcoming book on the 6 Fundamentals of Marketing, launches at the yorCMO Summit and 10-year celebration in Dallas, March 14 to 16, 2027. It gives owners the standard in plain words. Alliance members take part in the book campaign.
           </p>
-        </div>
-      </section>
-
-      <section className="white">
-        <div className="wrap narrow" style={{ maxWidth: 820 }}>
-          <div className="kicker">CORE</div>
-          <h2>How certified CMOs deliver the standard.</h2>
-          <p className="lede">
-            The yorCMO CORE Marketing System was built from 10 years of the 6 Fundamentals in client work. CORE helps a certified CMO
-            run the standard with clients week after week. The moat is the standard and the CMOs certified in it. CORE is how they deliver it.
-          </p>
-        </div>
-      </section>
-
-      <section className="independence">
-        <div className="wrap">
-          <div className="kicker">Membership</div>
-          <h2>What membership includes.</h2>
-          <div className="grid g4" style={{ marginTop: 26 }}>
-            <div className="card"><h3>Your firm and clients stay yours</h3><p>Build under your own name. Your firm, your self-sourced clients and your intellectual property belong to you.</p></div>
-            <div className="card"><h3>The member marketplace</h3><p>List your services, delivery capacity, playbooks and products for other members, and buy from members who deliver the work the way you would.</p></div>
-            <div className="card"><h3>One flat membership</h3><p>{OFFERINGS.membership.price} a month. No royalties and no cut of your client work.</p></div>
-            <div className="card"><h3>Month to month</h3><p>No long-term agreement. Manage or cancel your membership from your account anytime.</p></div>
-          </div>
-          <p style={{ marginTop: 22 }}>Membership is by application. Every new member is vetted through a review of their work, an interview and two references.</p>
         </div>
       </section>
 
@@ -130,7 +129,7 @@ export default function Home() {
             <blockquote className="founder-quote">
               "What you know should build something you own, in your own firm."
             </blockquote>
-            <p style={{ marginTop: 22 }}><Link className="btn" href="/story#joe">More about Joe</Link></p>
+            <p style={{ marginTop: 22 }}><Link href="/story#joe" style={{ color: '#dfe5ee', textDecoration: 'underline' }}>More about Joe</Link></p>
           </div>
         </div>
       </section>
@@ -153,14 +152,18 @@ export default function Home() {
               <p>$350 a month, month to month.</p>
             </div>
           </div>
-          <p style={{ marginTop: 26, display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link className="btn dark" href="/apply">Apply for Certification</Link>
-            <Link className="btn outline" href="/talk">Talk to us first</Link>
-          </p>
           <p className="quote" style={{ margin: '56px auto 0' }}>
             We are not freelancers. <em>We are firm owners.</em>
           </p>
           <p className="muted small" style={{ marginTop: 10 }}>From The Fractional Firm Manifesto by Joe Frost</p>
+        </div>
+      </section>
+
+      <section className="dark center">
+        <div className="wrap narrow" style={{ maxWidth: 820 }}>
+          <div className="kicker">Certification</div>
+          <h2>Ready to earn the credential?</h2>
+          <p style={{ marginTop: 26 }}><Link className="btn" href="/apply">Apply for Certification</Link></p>
         </div>
       </section>
     </>

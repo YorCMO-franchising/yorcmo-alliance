@@ -11,10 +11,9 @@ export default async function Header() {
         <Link className="brand" href="/"><b>yorCMO</b><span>Alliance</span></Link>
         <MenuButton />
         <nav className="main" id="nav">
-          <Link href="/story">Our story</Link>
+          <Link href="/#why">Certification</Link>
           <Link href="/membership">Membership</Link>
-          <Link href="/marketplace">Marketplace</Link>
-          <Link href="/#who">The community</Link>
+          <Link href="/story">Our story</Link>
           {session ? (
             <>
               <Link href={member ? '/member' : '/account'}>{member ? 'Member area' : 'My account'}</Link>

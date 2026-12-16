@@ -14,7 +14,6 @@ export default function Footer() {
             <h4>Alliance</h4>
             <Link href="/story">Our story</Link>
             <Link href="/membership">Membership</Link>
-            <Link href="/marketplace">Marketplace</Link>
             <Link href="/operating-cmo">A different job</Link>
             <Link href="/apply">Apply</Link>
           </div>
