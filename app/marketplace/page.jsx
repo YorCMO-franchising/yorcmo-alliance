@@ -1,97 +1,23 @@
 import Link from 'next/link';
-import { CATEGORIES, REFERRAL_TERMS, supabaseConfigured } from '@/lib/config';
-import { createAdminClient } from '@/lib/supabase/admin';
-import { DEMO, demoCounts } from '@/lib/demo';
 
-export const metadata = { title: 'Marketplace' };
-export const revalidate = 300;
+export const metadata = { title: 'Member marketplace' };
 
-async function liveCounts() {
-  if (DEMO) return demoCounts();
-  if (!supabaseConfigured || !process.env.SUPABASE_SERVICE_ROLE_KEY) return null;
-  try {
-    const db = createAdminClient();
-    const [{ count: listings }, { count: members }] = await Promise.all([
-      db.from('listings').select('id', { count: 'exact', head: true }).eq('status', 'approved'),
-      db.from('profiles').select('id', { count: 'exact', head: true }).eq('membership_status', 'active'),
-    ]);
-    return { listings: listings || 0, members: members || 0 };
-  } catch {
-    return null;
-  }
-}
-
-const CATEGORY_HELP = {
-  service: 'Services members deliver for each other or each other\'s clients.',
-  capacity: 'Trusted hands to take on delivery so you can step out of the calendar.',
-  ip: 'Playbooks, frameworks and workshops you can license instead of rebuilding.',
-  product: 'Templates, tools and assets that save hours.',
-};
-
-export default async function Marketplace() {
-  const counts = await liveCounts();
+export default function Marketplace() {
   return (
     <>
       <section className="hero page-hero">
         <div className="wrap">
           <div className="kicker">The member marketplace</div>
-          <h1>Sell what you know. Buy the capacity you need.</h1>
-          <p className="lede">A members-only market where Alliance members sell services, delivery capacity, playbooks and products to each other.</p>
-          <div className="ctas">
-            <Link className="btn" href="/apply">Apply for Certification</Link>
-            <Link className="btn ghost" href="/login?next=/member/marketplace">Members: sign in</Link>
-          </div>
-        </div>
-      </section>
-
-      {counts && (counts.listings > 0 || counts.members > 0) && (
-        <section style={{ padding: '36px 0 0' }}>
-          <div className="wrap stat-row">
-            <div className="stat"><div className="n">{counts.members}</div><div className="l">Active members</div></div>
-            <div className="stat"><div className="n">{counts.listings}</div><div className="l">Live listings</div></div>
-            <div className="stat"><div className="n">Reviewed</div><div className="l">Every application is reviewed before acceptance.</div></div>
-          </div>
-        </section>
-      )}
-
-      <section>
-        <div className="wrap">
-          <div className="section-head">
-            <div className="kicker">What members list</div>
-            <h2>Services, capacity, know-how and tools.</h2>
-          </div>
-          <div className="grid g3">
-            {Object.entries(CATEGORY_HELP).map(([k, v]) => (
-              <div className="card" key={k}><span className="tag">{CATEGORIES[k]}</span><p>{v}</p></div>
-            ))}
-            <div className="card" style={{ background: 'var(--navy)', color: '#c7d0dd', border: 0 }}>
-              <span className="tag" style={{ color: 'var(--accent)' }}>Your listing</span>
-              <p>Members create listings from the member area. Each is reviewed before it goes live.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="white">
-        <div className="wrap">
-          <div className="section-head">
-            <div className="kicker">How it works</div>
-            <h2>List, connect, agree, deliver.</h2>
-          </div>
-          <div className="grid g4">
-            <div className="card"><span className="tag">1</span><h3>List</h3><p>Describe your offer, set a price or take quotes.</p></div>
-            <div className="card"><span className="tag">2</span><h3>Review</h3><p>yorCMO reviews each listing before it goes live.</p></div>
-            <div className="card"><span className="tag">3</span><h3>Connect</h3><p>Members contact you through the marketplace. You see every inquiry in your inbox.</p></div>
-            <div className="card"><span className="tag">4</span><h3>Agree</h3><p>Buyer and seller agree scope and terms directly. {REFERRAL_TERMS}</p></div>
-          </div>
+          <h1>Available to certified members.</h1>
+          <p className="lede">A members-only market where Alliance members sell services, delivery capacity, playbooks and products to each other. The marketplace is included with Alliance membership.</p>
         </div>
       </section>
 
       <section className="center">
         <div className="wrap">
-          <h2>Buy and sell with members who get it.</h2>
-          <p className="lede">The marketplace is included with Alliance membership.</p>
+          <h2>Get certified to join the Alliance.</h2>
           <p style={{ marginTop: 26 }}><Link className="btn dark" href="/apply">Apply for Certification</Link></p>
+          <p className="small muted" style={{ marginTop: 14 }}>Members: <Link href="/login?next=/member/marketplace">sign in</Link> to open the marketplace.</p>
         </div>
       </section>
     </>
