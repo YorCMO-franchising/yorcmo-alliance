@@ -4,7 +4,7 @@ import Footer from '@/components/Footer';
 
 export const metadata = {
   title: { default: 'yorCMO Alliance | Certification in the 6 Fundamentals of Marketing', template: '%s · yorCMO Alliance' },
-  description: 'Founded by Joe Frost in 2017, the yorCMO Alliance is where CMOs get certified in the 6 Fundamentals of Marketing, the standard behind yorCMO client work and the book Foundation First.',
+  description: 'Founded by Joe Frost in 2017, the yorCMO Alliance is where CMOs get certified in the 6 Fundamentals of Marketing, the standard behind yorCMO client work and the upcoming book Foundation First.',
 };
 
 export default function RootLayout({ children }) {

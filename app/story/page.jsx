@@ -107,7 +107,7 @@ export default function Story() {
             <div className="kicker">Founder</div>
             <h2>Meet Joe Frost</h2>
             <p className="lede" style={{ color: '#dfe5ee' }}>
-              Joe founded yorCMO in 2017 and is an entrepreneur, building companies where trusted specialists
+              Joe founded yorCMO in 2017. He's an entrepreneur who builds companies where trusted specialists
               come together to do great work.
             </p>
             <p style={{ marginTop: 14 }}>
@@ -208,7 +208,7 @@ export default function Story() {
             <div className="kicker">What's next</div>
             <h2>Foundation First</h2>
             <p className="lede">
-              Ten years of the 6 Fundamentals, in a book written for business owners. It gives them two paths: do it
+              Ten years of the 6 Fundamentals, in an upcoming book written for business owners. It gives them two paths: do it
               themselves, or bring in a CMO to help.
             </p>
             <p style={{ marginTop: 14 }}>

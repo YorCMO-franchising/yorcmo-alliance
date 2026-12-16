@@ -10,7 +10,7 @@ export default function Home() {
           <div className="kicker">The yorCMO Alliance</div>
           <h1>Earn the Credential <em>Behind yorCMO Client Work.</em></h1>
           <p className="lede">
-            Get certified in the 6 Fundamentals of Marketing, the standard behind yorCMO client work since 2017 and the book Foundation First. Join a community of certified CMOs who refer clients to each other and keep their firms and clients their own.
+            Get certified in the 6 Fundamentals of Marketing, the standard behind yorCMO client work since 2017 and the upcoming book Foundation First. Join a community of certified CMOs who refer clients to each other and keep their firms and clients their own.
           </p>
           <div className="ctas">
             <Link className="btn" href="/apply">Apply for Certification</Link>
@@ -38,7 +38,7 @@ export default function Home() {
             <h2>One standard, six fundamentals, 10 years of client work.</h2>
             <p className="lede">
               The 6 Fundamentals of Marketing are the system yorCMO CMOs have run with clients since 2017.
-              Foundation First, our book for business owners, is built on them.
+              Foundation First, our upcoming book for business owners, is built on them.
             </p>
           </div>
           <div className="grid g3">
@@ -90,7 +90,7 @@ export default function Home() {
           <div className="kicker">Foundation First</div>
           <h2>Foundation First</h2>
           <p className="lede">
-            Foundation First, our book on the 6 Fundamentals of Marketing, gives owners the standard in plain words. Alliance members take part in the book campaign.
+            Foundation First, our upcoming book on the 6 Fundamentals of Marketing, gives owners the standard in plain words. Alliance members take part in the book campaign.
           </p>
         </div>
       </section>

@@ -22,7 +22,7 @@ export default function Membership() {
         <div className="wrap">
           <div className="kicker">Alliance membership</div>
           <h1>Get Certified in the 6 Fundamentals of Marketing.</h1>
-          <p className="lede">Certification in the 6 Fundamentals of Marketing, the standard behind yorCMO client work since 2017 and the book Foundation First, with a community of certified CMOs who refer clients to each other.</p>
+          <p className="lede">Certification in the 6 Fundamentals of Marketing, the standard behind yorCMO client work since 2017 and the upcoming book Foundation First, with a community of certified CMOs who refer clients to each other.</p>
         </div>
       </section>
 
