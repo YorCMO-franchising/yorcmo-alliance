@@ -39,7 +39,7 @@ export default async function Members({ searchParams }) {
               {m.id !== user.id && <a className="btn sm dark" href={`mailto:${m.email}`}>Email</a>}
             </div>
           </article>
-        )) : <div className="empty">{q ? 'No members match that search.' : 'No members in the directory yet.'}</div>}
+        )) : <div className="empty">{q ? 'No members match that search.' : 'Certified members will appear here as they join.'}</div>}
       </div>
     </>
   );

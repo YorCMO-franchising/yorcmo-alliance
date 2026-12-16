@@ -12,7 +12,7 @@ export default function Story() {
       <section className="hero page-hero">
         <div className="wrap">
           <div className="kicker">Our story</div>
-          <h1>We spent ten years helping CMOs go independent. <em>Now we help every marketing entrepreneur own what they build.</em></h1>
+          <h1>We spent ten years helping CMOs go independent. <em>Now we help CMOs earn certification in the 6 Fundamentals.</em></h1>
         </div>
       </section>
 
@@ -32,7 +32,7 @@ export default function Story() {
               </p>
               <p>
                 To make the work repeatable, we built a shared system, the <strong>6 Fundamentals of Marketing</strong>,
-                so every CMO ran the same proven playbook, and every owner knew what they were getting.
+                so every CMO ran the same playbook, and every owner knew what they were getting.
               </p>
             </div>
           </div>
@@ -58,9 +58,7 @@ export default function Story() {
             <div>
               <h2>Two problems that wouldn't go away</h2>
               <p>
-                <strong>Pipeline.</strong> The work was excellent; finding the next client wasn't. As one CMO put it
-                to us: "I don't have a pipeline. That's the biggest issue." Many had done unpaid work for referral
-                partners and still never ended up in front of buyers.
+                <strong>Pipeline.</strong> The work was excellent; finding the next client wasn't.
               </p>
               <p>
                 <strong>Value that walks out the door.</strong> Every company that hires an independent marketer counts
@@ -79,14 +77,12 @@ export default function Story() {
             <div>
               <h2>The Alliance</h2>
               <p>
-                Those problems were never just a CMO problem. The SEO specialist, the brand consultant, the content
-                strategist and the marketer going out on their own all live them too. And they need each other:
-                leaders need trusted hands to deliver, and specialists need the work leaders bring in.
+                Those problems kept coming up for the CMOs we worked with, and the CMOs who lived them needed each other.
               </p>
               <p>
-                So we're spending the next decade on a different goal: helping marketing entrepreneurs build firms
-                with their own clients, their own intellectual property, and delivery that doesn't depend on their
-                calendar. The Alliance is the community where they do it together.
+                So we're spending the next decade helping CMOs build firms with their own clients, their own
+                intellectual property, and delivery that doesn't depend on their calendar. The Alliance is where CMOs
+                earn certification in the 6 Fundamentals of Marketing and work alongside other certified CMOs.
               </p>
               <p>
                 The Alliance helps members get in front of owners, with Foundation First, speaking and a community that put members in rooms owners
@@ -94,10 +90,10 @@ export default function Story() {
                 know to each other.
               </p>
               <dl className="statements light">
-                <dt>PURPOSE</dt><dd>Create wealth for marketing entrepreneurs.</dd>
+                <dt>PURPOSE</dt><dd>Make the 6 Fundamentals the standard owners trust, and the CMOs who hold it the ones they hire.</dd>
                 <dt>VISION</dt><dd>Become the most trusted home for building independently owned marketing enterprises.</dd>
                 <dt>MISSION</dt><dd>Multiply the expertise of exceptional marketing leaders through collective leverage.</dd>
-                <dt>PROMISE</dt><dd>Earn today. Scale tomorrow. Own what you build.</dd>
+                <dt>PROMISE</dt><dd>A standard worth earning, and a community of CMOs who hold it together.</dd>
               </dl>
             </div>
           </div>
@@ -111,20 +107,19 @@ export default function Story() {
             <div className="kicker">Founder</div>
             <h2>Meet Joe Frost</h2>
             <p className="lede" style={{ color: '#dfe5ee' }}>
-              A 7× founder, Joe has spent 25 years as an entrepreneur, building companies where trusted specialists
+              Joe founded yorCMO in 2017. He's an entrepreneur who builds companies where trusted specialists
               come together to do great work.
             </p>
             <p style={{ marginTop: 14 }}>
               He built HomeSmartz, a mortgage brokerage that thrived on distributed trust, and Frost Media Group, where
               two decades of film crews (specialists assembled for the project, trusted with their craft, dissolved at
               the wrap) showed him how well a team of independent specialists can work. Then came yorCMO, the Fractional
-              Professionals Association, the country's largest community of fractional executives, and Guided
+              Professionals Association, and Guided
               Outsourcing, which builds skilled global teams.
             </p>
             <p>
               An MBA with a background in chemical engineering, Joe is a university professor of entrepreneurship,
-              President of Entrepreneurs' Organization (EO) Nebraska, and a keynote speaker on the future of work on
-              three continents. He hosts The Fractional C-Suite Retreat podcast, with 85+ episodes, and the weekly Cup
+              President of Entrepreneurs' Organization (EO) Nebraska, and a keynote speaker on the future of work. He hosts The Fractional C-Suite Retreat podcast and the weekly Cup
               of Joe on LinkedIn Live. He wrote <em>New Media Habits</em> and <em>Million Dollar Fractional Firm</em>,
               the complete FROST framework, and coaches a select group of fractional executives 1:1, by application.
               Friends call him "Omaha Joe."
@@ -213,18 +208,17 @@ export default function Story() {
             <div className="kicker">What's next</div>
             <h2>Foundation First</h2>
             <p className="lede">
-              Ten years of the 6 Fundamentals, in a book written for business owners. It gives them two paths: do it
+              Ten years of the 6 Fundamentals, in an upcoming book written for business owners. It gives them two paths: do it
               themselves, or bring in a CMO to help.
             </p>
             <p style={{ marginTop: 14 }}>
-              Foundation First launches at the yorCMO Summit and ten-year celebration in Dallas, March 14 to 16, 2027.
               Alliance members take part in the book campaign.
             </p>
           </div>
           <div className="card center">
             <h3>Help us write the next ten years.</h3>
             <p>The Alliance is for marketing leaders who are ready to stop competing on hours and start building something they own.</p>
-            <p style={{ marginTop: 20 }}><Link className="btn dark block" href="/apply">Apply to join</Link></p>
+            <p style={{ marginTop: 20 }}><Link className="btn dark block" href="/apply">Apply for Certification</Link></p>
           </div>
         </div>
       </section>

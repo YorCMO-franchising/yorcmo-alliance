@@ -26,14 +26,11 @@ export default function TalkForm() {
           <select id="t-role" name="role" defaultValue="">
             <option value="">Choose one</option>
             <option>CMO (fractional or operating)</option>
-            <option>Marketing specialist</option>
-            <option>Consultant or advisor</option>
-            <option>Marketer going independent</option>
             <option>Other</option>
           </select>
         </div>
       </div>
-      <div><label htmlFor="t-msg">What would you like to talk about?</label><textarea id="t-msg" name="message" placeholder="Where your practice is today, and what you want from the Alliance." /></div>
+      <div><label htmlFor="t-msg">What would you like to talk about?</label><textarea id="t-msg" name="message" placeholder="Where you are as a CMO today, and what you want from certification." /></div>
       <div style={{ position: 'absolute', left: '-9999px' }} aria-hidden="true">
         <label htmlFor="t-web">Website</label><input id="t-web" name="website" tabIndex={-1} autoComplete="off" />
       </div>

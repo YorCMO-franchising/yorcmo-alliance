@@ -22,7 +22,7 @@ async function liveCounts() {
 }
 
 const CATEGORY_HELP = {
-  service: 'Specialist services members deliver for each other or each other\'s clients.',
+  service: 'Services members deliver for each other or each other\'s clients.',
   capacity: 'Trusted hands to take on delivery so you can step out of the calendar.',
   ip: 'Playbooks, frameworks and workshops you can license instead of rebuilding.',
   product: 'Templates, tools and assets that save hours.',
@@ -38,7 +38,7 @@ export default async function Marketplace() {
           <h1>Sell what you know. Buy the capacity you need.</h1>
           <p className="lede">A members-only market where Alliance members sell services, delivery capacity, playbooks and products to each other.</p>
           <div className="ctas">
-            <Link className="btn" href="/apply">Apply to buy and sell</Link>
+            <Link className="btn" href="/apply">Apply for Certification</Link>
             <Link className="btn ghost" href="/login?next=/member/marketplace">Members: sign in</Link>
           </div>
         </div>
@@ -49,7 +49,7 @@ export default async function Marketplace() {
           <div className="wrap stat-row">
             <div className="stat"><div className="n">{counts.members}</div><div className="l">Active members</div></div>
             <div className="stat"><div className="n">{counts.listings}</div><div className="l">Live listings</div></div>
-            <div className="stat"><div className="n">5 steps</div><div className="l">Vetting for every new member</div></div>
+            <div className="stat"><div className="n">Reviewed</div><div className="l">Every application is reviewed before acceptance.</div></div>
           </div>
         </section>
       )}
@@ -91,7 +91,7 @@ export default async function Marketplace() {
         <div className="wrap">
           <h2>Buy and sell with members who get it.</h2>
           <p className="lede">The marketplace is included with Alliance membership.</p>
-          <p style={{ marginTop: 26 }}><Link className="btn dark" href="/apply">Apply to join</Link></p>
+          <p style={{ marginTop: 26 }}><Link className="btn dark" href="/apply">Apply for Certification</Link></p>
         </div>
       </section>
     </>

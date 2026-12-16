@@ -10,9 +10,9 @@ export default function Talk() {
       <div className="wrap split">
         <div>
           <div className="kicker">Talk to us first</div>
-          <h1 style={{ fontSize: 'clamp(32px,4vw,46px)' }}>A 20-minute conversation, no pitch.</h1>
+          <h1 style={{ fontSize: 'clamp(32px,4vw,46px)' }}>A short call, no pitch.</h1>
           <p className="lede" style={{ marginTop: 14 }}>
-            Tell us where your practice is and what you're building. We'll tell you honestly whether the Alliance
+            Tell us about your work as a CMO and what you want from certification. We'll tell you honestly whether the Alliance
             fits, and what your first 90 days would look like.
           </p>
           {CALL_URL && (
@@ -21,7 +21,7 @@ export default function Talk() {
             </p>
           )}
           <p className="small muted" style={{ marginTop: 22 }}>
-            Ready already? <Link href="/apply">Apply to join</Link>.
+            Ready already? <Link href="/apply">Apply for Certification</Link>.
           </p>
         </div>
         <div>

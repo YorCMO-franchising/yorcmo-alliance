@@ -19,7 +19,7 @@ export default async function Dashboard() {
       <div className="page-head">
         <div>
           <div className="kicker">Member area</div>
-          <h1>Welcome{profile.full_name ? `, ${profile.full_name.split(' ')[0]}` : ''}.</h1>
+          <h1>Welcome.</h1>
         </div>
         <Link className="btn dark" href="/member/listings/new">Create a listing</Link>
       </div>

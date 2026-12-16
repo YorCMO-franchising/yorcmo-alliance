@@ -24,7 +24,7 @@ export default async function Account() {
         <p style={{ margin: '14px 0 22px' }}>{body}</p>
         <div className="actions">
           {isActive(profile) && <Link className="btn dark" href="/member">Member area</Link>}
-          {status === 'none' && <Link className="btn dark" href="/apply">Apply to join</Link>}
+          {status === 'none' && <Link className="btn dark" href="/apply">Apply for Certification</Link>}
           {profile?.stripe_customer_id && (
             <form action={openBillingPortal}><button className="btn outline" type="submit">Manage billing</button></form>
           )}
