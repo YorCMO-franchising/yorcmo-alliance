@@ -107,7 +107,7 @@ export default function Story() {
             <div className="kicker">Founder</div>
             <h2>Meet Joe Frost</h2>
             <p className="lede" style={{ color: '#dfe5ee' }}>
-              Joe founded yorCMO in 2017. He has spent 25 years as an entrepreneur, building companies where trusted specialists
+              Joe founded yorCMO in 2017. A 7× founder, he has spent 25 years as an entrepreneur, building companies where trusted specialists
               come together to do great work.
             </p>
             <p style={{ marginTop: 14 }}>
@@ -119,7 +119,7 @@ export default function Story() {
             </p>
             <p>
               An MBA with a background in chemical engineering, Joe is a university professor of entrepreneurship,
-              President of Entrepreneurs' Organization (EO) Nebraska, and a keynote speaker on the future of work. He hosts The Fractional C-Suite Retreat podcast, with 85+ episodes, and the weekly Cup
+              President of Entrepreneurs' Organization (EO) Nebraska, and a keynote speaker on the future of work on three continents. He hosts The Fractional C-Suite Retreat podcast, with 85+ episodes, and the weekly Cup
               of Joe on LinkedIn Live. He wrote <em>New Media Habits</em> and <em>Million Dollar Fractional Firm</em>,
               the complete FROST framework, and coaches a select group of fractional executives 1:1, by application.
               Friends call him "Omaha Joe."
