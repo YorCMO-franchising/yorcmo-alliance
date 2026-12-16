@@ -58,10 +58,6 @@ export default function Home() {
             <div className="kicker">The path to certification</div>
             <h2>What it takes to earn it.</h2>
             <p className="lede">Certification isn't handed out with a sign-up. Here is the path as it stands today.</p>
-            <p style={{ marginTop: 16 }}>
-              Already a yorCMO CMO? If you've completed yorCMO training, you're already certified, and Alliance membership is
-              included in your current agreement.
-            </p>
           </div>
           <ol className="steps">
             <li><strong>Apply</strong><span>Tell us about your experience, share work samples and give two references, and pay the application fee.</span></li>
@@ -113,7 +109,7 @@ export default function Home() {
           <div className="grid g4" style={{ marginTop: 26 }}>
             <div className="card"><h3>Your firm and clients stay yours</h3><p>Build under your own name. Your firm, your self-sourced clients and your intellectual property belong to you.</p></div>
             <div className="card"><h3>The member marketplace</h3><p>List your services, delivery capacity, playbooks and products for other members, and buy from members who deliver the work the way you would.</p></div>
-            <div className="card"><h3>One flat membership</h3><p>{OFFERINGS.membership.price} a month. No royalties and no cut of your client work. Included for current yorCMO CMOs.</p></div>
+            <div className="card"><h3>One flat membership</h3><p>{OFFERINGS.membership.price} a month. No royalties and no cut of your client work.</p></div>
             <div className="card"><h3>Month to month</h3><p>No long-term agreement. Manage or cancel your membership from your account anytime.</p></div>
           </div>
           <p style={{ marginTop: 22 }}>Membership is by application. Every new member is vetted through a review of their work, an interview and two references.</p>
@@ -147,10 +143,6 @@ export default function Home() {
             <div style={{ borderTop: '1px solid var(--line)', padding: '20px 0' }}>
               <h3 style={{ fontSize: 19 }}>Who can apply?</h3>
               <p>CMOs, fractional or operating. Every new member is vetted through a review of their work, an interview and two references.</p>
-            </div>
-            <div style={{ borderTop: '1px solid var(--line)', padding: '20px 0' }}>
-              <h3 style={{ fontSize: 19 }}>I'm already a yorCMO CMO. Am I certified?</h3>
-              <p>If you've completed yorCMO training, you're already certified, and Alliance membership is included in your current agreement.</p>
             </div>
             <div style={{ borderTop: '1px solid var(--line)', padding: '20px 0' }}>
               <h3 style={{ fontSize: 19 }}>Do I keep my own firm and clients?</h3>
